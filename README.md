@@ -14,7 +14,7 @@ Though I'm studying geological engineering in School of Civil Engineering and Me
 
 <div align="center">
 
-![WebGPU Badge](https://img.shields.io/badge/WebGPU-Rust-orange?style=flat&logo=rust) ![DirectX Badge](https://img.shields.io/badge/DirectX-C%2B%2B%2026-blue?style=flat&logo=c%2B%2B) ![Compose Badge](https://img.shields.io/badge/Compose-Kotlin-purple?style=flat&logo=kotlin)
+![WebGPU Badge](https://img.shields.io/badge/WebGPU-Rust-orange?style=flat&logo=rust) ![DirectX Badge](https://img.shields.io/badge/DirectX-C%2B%2B%2026-blue?style=flat&logo=c%2B%2B) ![Compose Badge](https://img.shields.io/badge/Compose-Kotlin-purple?style=flat&logo=kotlin) ![Capy Badge](https://img.shields.io/badge/Capy-Zig-yellow?style=flat&logo=zig)
 
 </div>
 
